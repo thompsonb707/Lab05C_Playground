@@ -6,7 +6,7 @@ CXXFLAGS := -std=c++20 -Wall -Wextra
 LDFLAGS  := -lsfml-graphics -lsfml-window -lsfml-system
 
 # Dynamic tracking compilation matrices
-SRC      := main.cpp BouncingBox.cpp PulsingCircle.cpp
+SRC      := main.cpp BouncingBox.cpp PulsingCircle.cpp CursorFollower.cpp
 OBJ      := $(SRC:.cpp=.o)
 TARGET   := playground
 

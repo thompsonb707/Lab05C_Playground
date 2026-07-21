@@ -4,6 +4,7 @@
 #include "Entity.hpp"
 #include "BouncingBox.hpp"
 #include "PulsingCircle.hpp"
+#include "CursorFollower.hpp"
 
 int main() {
     // SFML 3: Requires explicit constructor syntax for VideoMode
@@ -18,6 +19,7 @@ int main() {
     // Dynamic Entity Allocation Spawns
     entities.push_back(std::make_unique<BouncingBox>(sf::Vector2f{100.f, 100.f}, sf::Vector2f{250.f, 180.f}));
     entities.push_back(std::make_unique<PulsingCircle>(sf::Vector2f{400.f, 300.f}));
+    entities.push_back(std::make_unique<CursorFollower>(sf::Vector2f{600.f, 400.f}, window));
 
     while (window.isOpen()) {
         float dt = clock.restart().asSeconds();
