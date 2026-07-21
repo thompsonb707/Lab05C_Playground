@@ -1,7 +1,7 @@
 #include "CursorFollower.hpp"
 
 CursorFollower::CursorFollower(sf::Vector2f pos, sf::RenderWindow& window)
-    : window(window), baseRadius(30.f), totalTime(0.f), velocity({0.f, 0.f}) {
+    : window(window), velocity({0.f, 0.f}), baseRadius(30.f), totalTime(0.f) {
     shape.setRadius(baseRadius);
     shape.setFillColor(sf::Color::Blue);
     shape.setOrigin({baseRadius, baseRadius});
